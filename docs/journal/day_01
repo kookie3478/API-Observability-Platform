@@ -1,0 +1,37 @@
+# Day 01
+
+## Goal
+
+Establish the foundation for a production-style API Observability Platform.
+
+## What I Built
+
+- Initialized the ASP.NET Core Web API project
+- Created the solution structure
+- Organized the repository
+- Added engineering documentation
+- Wrote the initial README
+- Prepared the repository for future development
+
+## What I Learned
+
+- How ASP.NET Core bootstraps an application.
+- Why repository structure matters before implementation.
+- The role of solutions (`.sln`) in organizing projects.
+- How thoughtful documentation supports long-term maintainability.
+
+## Problems Encountered
+
+- Received a 404 response when opening the root URL.
+
+## Root Cause
+
+The Web API template only exposed the default `WeatherForecast` endpoint. Since no endpoint was mapped to the root path, the framework correctly returned a 404 response.
+
+## Engineering Takeaway
+
+A clean architecture starts long before writing business logic. Organizing the repository and documenting design decisions early improves maintainability and makes future development more deliberate.
+
+## Next Goal
+
+Design the application architecture and begin implementing the request processing pipeline.
